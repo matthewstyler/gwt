@@ -49,7 +49,7 @@ public class ArgProcessorBaseTest extends ArgProcessorTestBase {
 
   public void testOptionOrderIsPrecedenceArgs() {
     assertProcessSuccess(argProcessor);
-    assertEquals(9, options.getOptimizationLevel());
+    assertEquals(8, options.getOptimizationLevel());
 
     assertProcessSuccess(argProcessor, "-optimize", "5");
     assertEquals(5, options.getOptimizationLevel());
@@ -84,7 +84,7 @@ public class ArgProcessorBaseTest extends ArgProcessorTestBase {
     assertEquals(true, options.shouldInlineLiteralParameters());
     assertEquals(false, options.isJsonSoycEnabled());
     assertEquals(JsNamespaceOption.NONE, options.getNamespace());
-    assertEquals(9, options.getOptimizationLevel());
+    assertEquals(8, options.getOptimizationLevel());
     assertEquals(false, options.shouldOptimizeDataflow());
     assertEquals(true, options.shouldOrdinalizeEnums());
     assertEquals(JsOutputOption.OBFUSCATED, options.getOutput());

@@ -18,8 +18,7 @@ package com.google.gwt.dev.util.arg;
 import com.google.gwt.util.tools.ArgHandlerInt;
 
 /**
- * Set the optimization level from the command line.  For now, level 1 is the same
- * as draft compile, and level 9 is the same as the default (maximum optimization).
+ * Sets the compiler optimization level from the command line.
  *
  * TODO(zundel): In theory, a level 0 should be possible, where all optimizers
  * are eliminated for the fastest possible compile.  In practice, code generation
@@ -35,7 +34,7 @@ public class ArgHandlerOptimize extends ArgHandlerInt {
 
   @Override
   public String getPurpose() {
-    return "Sets the optimization level used by the compiler.  0=none 9=maximum.";
+    return "Sets the optimization level used by the compiler.  0=none 8=default 9=maximum.";
   }
 
   @Override
